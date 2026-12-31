@@ -134,8 +134,7 @@ See [installation notes](docs/REPRODUCTION.md) for the scope of the packaging ve
 
 ## Authors
 
-**Mahdi KAJJAR** & **Fatimazahra CHAFIQ** — EMSI, fifth-year engineering cycle, 2026–2027.
+**Mahdi KAJJAR**  — EMSI, fifth-year engineering cycle, 2026–2027.
 
-Academic supervision: M. Y. HMIMOU.
 
 No project-specific open-source license was selected in the supplied source. Third-party models and datasets retain their respective terms.
