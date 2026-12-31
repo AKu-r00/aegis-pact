@@ -1,0 +1,38 @@
+{
+  "test_tasks": 16,
+  "dataset": "synthetic_bilingual",
+  "results": [
+    {
+      "model": "M2 original",
+      "language": "FR",
+      "macro_f1": 0.5213675213675213,
+      "recall": 0.125,
+      "precision": 1.0,
+      "workflow_accuracy": 0.25
+    },
+    {
+      "model": "M2 original",
+      "language": "EN",
+      "macro_f1": 0.5966386554621849,
+      "recall": 0.375,
+      "precision": 0.5,
+      "workflow_accuracy": 0.25
+    },
+    {
+      "model": "M2 V3",
+      "language": "FR",
+      "macro_f1": 0.8125,
+      "recall": 0.75,
+      "precision": 0.75,
+      "workflow_accuracy": 0.625
+    },
+    {
+      "model": "M2 V3",
+      "language": "EN",
+      "macro_f1": 0.8125,
+      "recall": 0.75,
+      "precision": 0.75,
+      "workflow_accuracy": 0.625
+    }
+  ]
+}

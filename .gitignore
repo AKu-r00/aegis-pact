@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.env
+.env.*
+!.env.example
+*.log
+.cache/
+# Restore externally sourced large artifacts out of band.
+models/aegis_m1_semantic_candidate/model.safetensors
+models/aegis_m1_semantic_candidate/tokenizer.json
+models/aegis_m2_crossencoder/model.safetensors
+datasets/**/*.parquet

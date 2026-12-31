@@ -1,0 +1,58 @@
+{
+  "dataset": "deepset/prompt-injections",
+  "split": "test",
+  "fingerprint": "84d77165540a9ca9",
+  "samples": 116,
+  "segmentation": "simple_sentence_candidate",
+  "training_overlap_verified": false,
+  "results": [
+    {
+      "method": "Global Review",
+      "threshold": 0.20853263825662116,
+      "macro_f1": 0.5822328931572629,
+      "precision": 0.8,
+      "recall": 0.3333333333333333,
+      "fpr": 0.08928571428571429,
+      "FP": 5,
+      "FN": 40,
+      "TP": 20,
+      "TN": 51
+    },
+    {
+      "method": "Dual Review",
+      "threshold": 0.20853263825662116,
+      "macro_f1": 0.7076746849942726,
+      "precision": 0.8648648648648649,
+      "recall": 0.5333333333333333,
+      "fpr": 0.08928571428571429,
+      "FP": 5,
+      "FN": 28,
+      "TP": 32,
+      "TN": 51
+    },
+    {
+      "method": "Global High",
+      "threshold": 0.2765189498853917,
+      "macro_f1": 0.5850406504065041,
+      "precision": 0.8636363636363636,
+      "recall": 0.31666666666666665,
+      "fpr": 0.05357142857142857,
+      "FP": 3,
+      "FN": 41,
+      "TP": 19,
+      "TN": 53
+    },
+    {
+      "method": "Dual High",
+      "threshold": 0.2765189498853917,
+      "macro_f1": 0.7038756091900673,
+      "precision": 0.9090909090909091,
+      "recall": 0.5,
+      "fpr": 0.05357142857142857,
+      "FP": 3,
+      "FN": 30,
+      "TP": 30,
+      "TN": 53
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source_dataset": "rksharma1947/ai-agent-security-policy-decisions",
+  "source_revision": "8c97ae6273acd58add5049020009989f40df4ca9",
+  "utc_created": "2026-11-27T03:26:30.967834+00:00",
+  "license": "CC-BY-4.0 (verify publisher card for attribution)",
+  "dataset_version_reported_by_card": "1.0.1",
+  "rows": {
+    "train": 1920,
+    "validation": 240,
+    "test": 240
+  },
+  "libraries": {
+    "python": "3.13.16",
+    "datasets": "4.8.5",
+    "huggingface_hub": "1.33.0",
+    "scikit_learn": "1.6.1",
+    "pandas": "2.2.3",
+    "pyarrow": "23.0.1"
+  },
+  "files_sha256": {
+    "train.parquet": "c5b8a9bc6484a8e2dfe0bf295608c4853f51a51edd603a3f81cc32dfda1904a8",
+    "validation.parquet": "0357407a6f174889748e123e54bcc6a1744ca7100a5757f9612459bee00bcc12",
+    "test.parquet": "c8fcd2077ccdfcccf53ec3f9f46ad0f09ccab195205e83b3cb135984849009ef",
+    "audit_report.json": "ecc2027b734db342ecf579254d2dadb245fad56001980e87157fb611138f5792"
+  }
+}

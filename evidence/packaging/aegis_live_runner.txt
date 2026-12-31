@@ -1,0 +1,3 @@
+AEGIS live runner: regression, injection, approval, parser tests PASS
+1000 deterministic synthetic authorization fuzz calls: invariants PASS
+No real Qwen model was executed by these offline tests.

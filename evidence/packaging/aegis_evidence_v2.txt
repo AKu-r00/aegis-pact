@@ -1,0 +1,1 @@
+Evidence V2 hardened: regression tests PASS (benign API mentions + injection + scope + abstention)

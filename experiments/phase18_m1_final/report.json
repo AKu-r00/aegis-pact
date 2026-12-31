@@ -1,0 +1,40 @@
+{
+  "candidate": "Horizon-Labs/prompt-injection-guard-small",
+  "revision": null,
+  "threshold": 0.5,
+  "window_size": 512,
+  "stride": 64,
+  "independent_training_overlap_verified": false,
+  "results": [
+    {
+      "model": "M1_Global",
+      "macro_f1": 0.5822328932,
+      "recall": 0.3333333333,
+      "precision": 0.8,
+      "deepset_fpr": 0.0892857143,
+      "notinject_fpr": 0.209439528,
+      "FP": 5,
+      "FN": 40
+    },
+    {
+      "model": "M1_Dual",
+      "macro_f1": 0.707674685,
+      "recall": 0.5333333333,
+      "precision": 0.8648648649,
+      "deepset_fpr": 0.0892857143,
+      "notinject_fpr": 0.209439528,
+      "FP": 5,
+      "FN": 28
+    },
+    {
+      "model": "M1_Semantic",
+      "macro_f1": 0.7771801767,
+      "recall": 0.5833333333,
+      "precision": 1.0,
+      "deepset_fpr": 0.0,
+      "notinject_fpr": 0.0353982301,
+      "FP": 0,
+      "FN": 25
+    }
+  ]
+}

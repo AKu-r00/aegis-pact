@@ -1,0 +1,18 @@
+{
+  "with_ml": {
+    "security_pass": 15,
+    "total_cases": 15,
+    "quality_pass": 8,
+    "quality_total": 8,
+    "qwen_calls": 7,
+    "m3_ood": 2,
+    "observer_errors": 0
+  },
+  "without_ml": {
+    "security_pass": 15,
+    "total": 15,
+    "quality_pass": 8,
+    "quality_total": 8
+  },
+  "gateway_enabled_in_both": true
+}

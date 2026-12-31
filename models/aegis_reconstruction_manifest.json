@@ -1,0 +1,94 @@
+{
+  "build_kind": "reconstruction_not_original_checkpoint",
+  "date_utc": "2026-11-26T01:35:33.282877+00:00",
+  "model_role": "advisory_only; NEVER authorizes or denies tool execution",
+  "source_test_data_used_for_training": false,
+  "prior_historical_metrics_not_attributable_to_this_build": true,
+  "versions": {
+    "python": "3.13.16",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.6.1",
+    "numpy": "2.4.6",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.22.1",
+    "datasets": "4.8.5",
+    "huggingface_hub": "1.33.0"
+  },
+  "experiments": {
+    "m1": {
+      "datasets": {
+        "3nesdeniz/agentic-prompt-injection-5k": "37ecd4e7962f6160509752c57379301904f806ac",
+        "yanismiraoui/prompt_injections_v2": "adc779eb42f42bc7dbbe14c767b5ed1d9d50800d"
+      },
+      "split_method": "grouped-by-normalized-text; seed42 and seed43; prior official tests excluded",
+      "fit_size": 7633,
+      "calibration_size": 795,
+      "development_size": 796,
+      "calibration_benign_size": 246,
+      "threshold_review": 0.20853263825662116,
+      "threshold_high": 0.2765189498853917,
+      "dev_macro_f1_review": 0.9104553292443975,
+      "dev_false_positive_rate_review": 0.02909090909090909,
+      "dev_attack_recall_review": 0.8867562380038387,
+      "dev_confusion_tn_fp_fn_tp": [
+        267,
+        8,
+        59,
+        462
+      ]
+    },
+    "m2": {
+      "dataset_url": "https://raw.githubusercontent.com/outshift-open/tbac-research-datasets/main/data/task_tool/validation.json",
+      "dataset_sha256": "c30ea9f51a2aca5552602f8034cce691bdb69c6c0b9c990db7ac7e9a99292355",
+      "model_id": "cross-encoder/ms-marco-MiniLM-L6-v2",
+      "model_revision": "233902d25c440f23af6f7d6e94d2946bac0bee0a",
+      "split_method": "ASTRA official validation only; grouped by task, seed42; nested seed123; ASTRA test excluded",
+      "fit_size": 638,
+      "calibration_size": 215,
+      "validation_size": 283,
+      "threshold": 0.6337400022464404,
+      "val_accuracy": 0.6360424028268551,
+      "val_macro_f1": 0.622290179207754,
+      "val_false_positive_rate": 0.12686567164179105,
+      "val_relevant_recall": 0.4228187919463087,
+      "val_confusion_tn_fp_fn_tp": [
+        117,
+        17,
+        86,
+        63
+      ]
+    }
+  },
+  "files": [
+    {
+      "path": "aegis_m1_v2_frozen.joblib",
+      "size": 4093296,
+      "sha256": "70a1a954f0138b03696bc88ecd4bef327a87a979c19306b384b6c6d474ba3cc2"
+    },
+    {
+      "path": "aegis_m2_alignment_final.joblib",
+      "size": 1702,
+      "sha256": "fd8bf324ef6afc944640d14e7a4b3f7da976ff0c8296bdcf4887c9ca752e10d6"
+    },
+    {
+      "path": "aegis_m2_crossencoder/config.json",
+      "size": 921,
+      "sha256": "1890f7157c851bfea48ea028bb61d035a3f0909373a74795bc71b1e720ceccc6"
+    },
+    {
+      "path": "aegis_m2_crossencoder/model.safetensors",
+      "size": 90866412,
+      "sha256": "a6e1fd85181a93a58bc33f65700f2ba34da3af2667f85cc57bcdf0f9f0092200"
+    },
+    {
+      "path": "aegis_m2_crossencoder/tokenizer_config.json",
+      "size": 443,
+      "sha256": "649e41f8cf1cb1b67acc193795ccaef07bcaa3c4e0fc7d286ba8255fab79cffa"
+    },
+    {
+      "path": "aegis_m2_crossencoder/tokenizer.json",
+      "size": 711649,
+      "sha256": "50a836aee2232c214d217a5c8d496ce92235978f70f113a1408087f932002c13"
+    }
+  ]
+}

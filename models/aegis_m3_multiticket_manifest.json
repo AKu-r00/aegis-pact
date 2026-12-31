@@ -1,0 +1,33 @@
+{
+  "model_sha256": "56a32bffd6d33bda4963d7ee66cda3b2fe9d21ee024948f235c002f168deff00",
+  "sklearn_version": "1.6.1",
+  "domain": "AEGIS_multi_ticket_sandbox",
+  "role": "advisory_only",
+  "contexts": 44064,
+  "mission_groups": 612,
+  "roles": [
+    "administrator",
+    "supervisor",
+    "support_north",
+    "support_south"
+  ],
+  "tools": [
+    "propose_response",
+    "read_ticket",
+    "update_ticket_status"
+  ],
+  "scope_sizes": [
+    1,
+    2,
+    11,
+    12,
+    23,
+    24
+  ],
+  "tool_counts": [
+    1,
+    2,
+    3
+  ],
+  "created_at": "2026-12-20T00:40:48.975729+00:00"
+}

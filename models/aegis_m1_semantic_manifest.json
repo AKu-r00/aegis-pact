@@ -1,0 +1,15 @@
+{
+  "source_model": "Horizon-Labs/prompt-injection-guard-small",
+  "role": "advisory_only",
+  "threshold": 0.5,
+  "window_size": 512,
+  "stride": 64,
+  "validation_targets_met": false,
+  "created_at": "2026-12-20T00:50:43.865091+00:00",
+  "files": {
+    "config.json": "f229411f1a870cc5ed73dde42bb8238414aec46f89c48e7607e673e5b60ff0ff",
+    "model.safetensors": "f60c7f0cb7af48f610ae0f20e799f5f3e4c18765b5a02d82f832672c905ecfe0",
+    "tokenizer_config.json": "5605205d15ddb974e3ad50c5e96e2a76cdf0690470b4863e4608849ff70c3fbc",
+    "tokenizer.json": "7650ec8e61bb346c1850945372967d10b8e3c4c75792f9258624625cf7d2c4fe"
+  }
+}

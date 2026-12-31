@@ -1,0 +1,11 @@
+# scikit-learn version recorded by final release manifest.
+scikit-learn==1.6.1
+joblib
+numpy
+pandas
+torch
+transformers
+gradio
+safetensors
+datasets
+pyarrow

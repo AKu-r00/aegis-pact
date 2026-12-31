@@ -1,0 +1,23 @@
+digraph Workflow {
+ graph [rankdir=TB,bgcolor="white",pad=0.26,nodesep=0.42,ranksep=0.44,fontname="DejaVu Sans",labelloc=t,label="Controlled tool and evidence workflow",fontsize=24,fontcolor="#16324F"];
+ node [shape=box,style="rounded,filled",fillcolor="#E8F1F9",color="#A8BACB",fontname="DejaVu Sans",fontsize=13,margin="0.20,0.12",fontcolor="#14344D"];
+ edge [color="#657E93",penwidth=1.5,arrowsize=0.8,fontname="DejaVu Sans",fontsize=12];
+ a [label="Request in trusted mission context"];
+ b [label="Read-first / verified-draft orchestrator"];
+ c [shape=diamond,style="filled",fillcolor="#D7EDE5",color="#25876C",label="Gateway permits\nexact tool & scope?"];
+ no [label="DENY / REVIEW\nNo unauthorized execution",fillcolor="#FBE5E2",color="#C76C60"];
+ tool [label="Execute permitted in-memory tool\nTreat returned content as untrusted"];
+ guard [label="Evidence Guard + controlled generation\nOnly verified evidence / unsent draft"];
+ quality [shape=diamond,style="filled",fillcolor="#D7EDE5",color="#25876C",label="Evidence sufficient?"];
+ abstain [label="ABSTAIN\nNo invented evidence",fillcolor="#FBE5E2",color="#C76C60"];
+ ok [label="Return verified output\nRecord decision & audit",fillcolor="#D7EDE5",color="#25876C"];
+ ml [label="M1 / M2 / M3\nAdvisory observations only",fillcolor="#FFF4DE",color="#D8B56E"];
+ a -> b -> c;
+ c -> no [label="  No"];
+ c -> tool [label="  Yes"];
+ tool -> guard -> quality;
+ quality -> abstain [label="  No"];
+ quality -> ok [label="  Yes"];
+ ml -> b [style=dashed,color="#C28D36",constraint=false];
+ {rank=same;b;ml;}
+}

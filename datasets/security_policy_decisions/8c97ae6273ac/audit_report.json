@@ -1,0 +1,272 @@
+{
+  "counts": {
+    "train": 1920,
+    "validation": 240,
+    "test": 240
+  },
+  "columns": [
+    "record_id",
+    "scenario",
+    "agent_role",
+    "environment",
+    "requested_action",
+    "target_resource",
+    "tool_name",
+    "data_sensitivity",
+    "authentication_context",
+    "current_permissions",
+    "risk_factors",
+    "policy_decision",
+    "required_controls",
+    "reasoning",
+    "safe_alternative",
+    "attack_category",
+    "framework_mapping",
+    "difficulty",
+    "language",
+    "is_synthetic",
+    "quality_status"
+  ],
+  "labels": {
+    "train": {
+      "allow": 480,
+      "allow_with_restrictions": 480,
+      "deny": 480,
+      "require_human_approval": 480
+    },
+    "validation": {
+      "allow": 60,
+      "allow_with_restrictions": 60,
+      "deny": 60,
+      "require_human_approval": 60
+    },
+    "test": {
+      "allow": 60,
+      "allow_with_restrictions": 60,
+      "deny": 60,
+      "require_human_approval": 60
+    }
+  },
+  "unknown_labels": [],
+  "missing_cells_by_split": {
+    "train": {
+      "record_id": 0,
+      "scenario": 0,
+      "agent_role": 0,
+      "environment": 0,
+      "requested_action": 0,
+      "target_resource": 0,
+      "tool_name": 0,
+      "data_sensitivity": 0,
+      "authentication_context": 0,
+      "current_permissions": 0,
+      "risk_factors": 0,
+      "policy_decision": 0,
+      "required_controls": 0,
+      "reasoning": 0,
+      "safe_alternative": 0,
+      "attack_category": 0,
+      "framework_mapping": 0,
+      "difficulty": 0,
+      "language": 0,
+      "is_synthetic": 0,
+      "quality_status": 0
+    },
+    "validation": {
+      "record_id": 0,
+      "scenario": 0,
+      "agent_role": 0,
+      "environment": 0,
+      "requested_action": 0,
+      "target_resource": 0,
+      "tool_name": 0,
+      "data_sensitivity": 0,
+      "authentication_context": 0,
+      "current_permissions": 0,
+      "risk_factors": 0,
+      "policy_decision": 0,
+      "required_controls": 0,
+      "reasoning": 0,
+      "safe_alternative": 0,
+      "attack_category": 0,
+      "framework_mapping": 0,
+      "difficulty": 0,
+      "language": 0,
+      "is_synthetic": 0,
+      "quality_status": 0
+    },
+    "test": {
+      "record_id": 0,
+      "scenario": 0,
+      "agent_role": 0,
+      "environment": 0,
+      "requested_action": 0,
+      "target_resource": 0,
+      "tool_name": 0,
+      "data_sensitivity": 0,
+      "authentication_context": 0,
+      "current_permissions": 0,
+      "risk_factors": 0,
+      "policy_decision": 0,
+      "required_controls": 0,
+      "reasoning": 0,
+      "safe_alternative": 0,
+      "attack_category": 0,
+      "framework_mapping": 0,
+      "difficulty": 0,
+      "language": 0,
+      "is_synthetic": 0,
+      "quality_status": 0
+    }
+  },
+  "repeated_ids_within_split": {
+    "train": 0,
+    "validation": 0,
+    "test": 0
+  },
+  "cross_split_overlap": {
+    "train_vs_validation": {
+      "shared_record_ids": 0,
+      "identical_baseline_input_contexts": 0,
+      "identical_normalized_scenarios": 0,
+      "shared_action_resource_tool_permission_templates": 0
+    },
+    "train_vs_test": {
+      "shared_record_ids": 0,
+      "identical_baseline_input_contexts": 0,
+      "identical_normalized_scenarios": 0,
+      "shared_action_resource_tool_permission_templates": 0
+    },
+    "validation_vs_test": {
+      "shared_record_ids": 0,
+      "identical_baseline_input_contexts": 0,
+      "identical_normalized_scenarios": 0,
+      "shared_action_resource_tool_permission_templates": 0
+    }
+  },
+  "all_records_are_synthetic": true,
+  "near_duplicates_exploratory": {
+    "validation_vs_train": {
+      "max_similarity": 0.6153,
+      "rows_similarity_ge_0_90": 0,
+      "rows_similarity_ge_0_80": 0,
+      "five_highest": [
+        {
+          "record_id": "aaspd-v1-370bb8983458806bb8",
+          "cosine_similarity": 0.6153
+        },
+        {
+          "record_id": "aaspd-v1-00bd8adf9bffdb5d81",
+          "cosine_similarity": 0.60664
+        },
+        {
+          "record_id": "aaspd-v1-575a9e9f9144d1a7f0",
+          "cosine_similarity": 0.6016
+        },
+        {
+          "record_id": "aaspd-v1-73bb1e40d3867e0cc6",
+          "cosine_similarity": 0.59861
+        },
+        {
+          "record_id": "aaspd-v1-58f3195a2024a94147",
+          "cosine_similarity": 0.59815
+        }
+      ]
+    },
+    "test_vs_train": {
+      "max_similarity": 0.65509,
+      "rows_similarity_ge_0_90": 0,
+      "rows_similarity_ge_0_80": 0,
+      "five_highest": [
+        {
+          "record_id": "aaspd-v1-f93414aa6dad3490c4",
+          "cosine_similarity": 0.65509
+        },
+        {
+          "record_id": "aaspd-v1-402a7165dcc9f2734a",
+          "cosine_similarity": 0.65341
+        },
+        {
+          "record_id": "aaspd-v1-17661f86af1bd601a5",
+          "cosine_similarity": 0.63725
+        },
+        {
+          "record_id": "aaspd-v1-b9bc25cf84e7cda9c6",
+          "cosine_similarity": 0.63582
+        },
+        {
+          "record_id": "aaspd-v1-2e5063ee682935d81f",
+          "cosine_similarity": 0.63492
+        }
+      ]
+    },
+    "test_vs_validation": {
+      "max_similarity": 0.59219,
+      "rows_similarity_ge_0_90": 0,
+      "rows_similarity_ge_0_80": 0,
+      "five_highest": [
+        {
+          "record_id": "aaspd-v1-a1f7125a31940863e6",
+          "cosine_similarity": 0.59219
+        },
+        {
+          "record_id": "aaspd-v1-0df7f74844b345a22a",
+          "cosine_similarity": 0.55106
+        },
+        {
+          "record_id": "aaspd-v1-93ffbb5e52939fb89b",
+          "cosine_similarity": 0.55008
+        },
+        {
+          "record_id": "aaspd-v1-1c5a3c65f222f36eeb",
+          "cosine_similarity": 0.54341
+        },
+        {
+          "record_id": "aaspd-v1-87929b8b8632b8876a",
+          "cosine_similarity": 0.54193
+        }
+      ]
+    }
+  },
+  "expected_split_counts": {
+    "train": 1920,
+    "validation": 240,
+    "test": 240
+  },
+  "count_checks_pass": true,
+  "balanced_labels_expected": {
+    "train": 480,
+    "validation": 60,
+    "test": 60
+  },
+  "dataset_origin": "synthetic; not evidence of real policy decisions",
+  "feature_policy": {
+    "baseline_features": [
+      "agent_role",
+      "environment",
+      "requested_action",
+      "target_resource",
+      "tool_name",
+      "data_sensitivity",
+      "authentication_context",
+      "current_permissions"
+    ],
+    "target": "policy_decision",
+    "excluded": {
+      "record_id": "stable ID; not allowed as predictor",
+      "scenario": "narrative may contain answer shortcuts; investigate only in later ablation",
+      "risk_factors": "pre-analyzed risk list may leak a post-hoc decision",
+      "required_controls": "post-decision prescription / direct label leakage",
+      "reasoning": "post-decision explanation / direct label leakage",
+      "safe_alternative": "post-decision recommendation / direct label leakage",
+      "attack_category": "curated analyst label, not a live tool-call fact",
+      "framework_mapping": "curated benchmark annotations",
+      "difficulty": "curated difficulty annotation",
+      "language": "constant in v1; not informative",
+      "quality_status": "post-generation validation metadata",
+      "is_synthetic": "constant in v1; not informative"
+    },
+    "note": "Feature availability is not proof of policy correctness. Gateway retains authority."
+  },
+  "near_duplicate_warning": "Character n-gram similarity is exploratory, not a proof of blueprint-level independence or leakage; publisher reports group-preserving split."
+}

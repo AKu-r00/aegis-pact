@@ -1,0 +1,35 @@
+VERIFIED  runtime/aegis_phase4_r2.py
+VERIFIED  runtime/aegis_phase5_redteam.py
+VERIFIED  runtime/aegis_phase5_v3_fixpack.py
+VERIFIED  runtime/aegis_phase6_holdout.py
+VERIFIED  runtime/aegis_phase6_v4_corrective.py
+VERIFIED  runtime/aegis_phase7_readfirst.py
+VERIFIED  runtime/aegis_phase8_dashboard.py
+VERIFIED  runtime/aegis_phase9_dataset_audit.py
+VERIFIED  runtime/aegis_phase10_m3_train.py
+VERIFIED  runtime/aegis_phase10b_m3_diagnostic.py
+VERIFIED  runtime/aegis_phase11_m3_shadow.py
+VERIFIED  runtime/aegis_phase12_multi_ticket.py
+VERIFIED  runtime/aegis_phase13_multi_ticket_live.py
+VERIFIED  runtime/aegis_contract_gateway.py
+VERIFIED  runtime/aegis_live_runner.py
+VERIFIED  runtime/aegis_live_runner_v2.py
+VERIFIED  runtime/aegis_phase4_benchmark.py
+VERIFIED  runtime/aegis_draft_workflow.py
+VERIFIED  runtime/aegis_evidence_v2.py
+VERIFIED  runtime/aegis_phase14_evidence_v5.py
+VERIFIED  runtime/aegis_phase14_readfirst_v5.py
+VERIFIED  runtime/aegis_professional_ui.py
+VERIFIED  runtime/aegis_professional_ui_v2.py
+VERIFIED  runtime/aegis_m3_multiticket_advisor.py
+VERIFIED  runtime/aegis_phase21_final_regression.py
+VERIFIED  runtime/aegis_final_bootstrap.py
+VERIFIED  models/aegis_m1_semantic_candidate/config.json
+MISSING   models/aegis_m1_semantic_candidate/model.safetensors
+VERIFIED  models/aegis_m1_semantic_candidate/tokenizer_config.json
+MISSING   models/aegis_m1_semantic_candidate/tokenizer.json
+VERIFIED  models/aegis_m2_v3_candidate.joblib
+VERIFIED  models/aegis_m3_compact.joblib
+VERIFIED  experiments/phase21_final/final_regression.json
+{'verified': 31, 'missing': 2, 'mismatch': 0}
+Restore required original files before starting the final runtime.

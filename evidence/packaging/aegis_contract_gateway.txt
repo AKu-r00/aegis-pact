@@ -1,0 +1,6 @@
+Intent-alignment fixtures: 18/18 PASS (trusted explicit contracts, NOT ML)
+Gateway execution/security tests: PASS
+Injection, cross-ticket, schema spoofing, approval binding/replay: PASS
+Unauthorised state changes: 0
+Final ticket status after trusted human approval: closed
+Audit records: 17
